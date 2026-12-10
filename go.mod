@@ -3,7 +3,7 @@ module github.com/hatamiarash7/redis-watcher
 go 1.26.3
 
 require (
-	github.com/getsentry/sentry-go v0.50.0
+	github.com/getsentry/sentry-go v0.50.1
 	github.com/prometheus/client_golang v1.25.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 	gopkg.in/yaml.v3 v3.0.1
